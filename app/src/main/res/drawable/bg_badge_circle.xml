@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Gold gradient background -->
+    <gradient
+        android:angle="135"
+        android:startColor="#FFD700"
+        android:centerColor="#FFC700"
+        android:endColor="#FFB700"
+        android:type="linear" />
+    
+    <!-- Gold border -->
+    <stroke
+        android:width="3dp"
+        android:color="#FFED4E" />
+    
+    <!-- Shadow effect -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp" />
+        
+</shape>

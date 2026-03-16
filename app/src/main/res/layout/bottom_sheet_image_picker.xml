@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/surface"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:text="Choose Image"
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Gallery Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_gallery"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="12dp"
+        android:text="📷  From Gallery"
+        android:textColor="@color/deep_obsidian"
+        android:textSize="16sp"
+        app:backgroundTint="@color/matte_gold"
+        app:cornerRadius="12dp"
+        app:icon="@android:drawable/ic_menu_gallery"
+        app:iconGravity="start"
+        app:iconTint="@color/deep_obsidian" />
+
+    <!-- Avatar Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_avatar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🎭  Select Avatar"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        app:backgroundTint="@color/surface_variant"
+        app:cornerRadius="12dp"
+        app:icon="@drawable/ic_person"
+        app:iconGravity="start"
+        app:iconTint="@color/text_primary" />
+
+</LinearLayout>

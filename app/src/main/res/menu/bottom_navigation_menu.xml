@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_day"
+        android:title="@string/home" />
+    <item
+        android:id="@+id/navigation_stats"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_report_image"
+        android:title="@string/stats" />
+    <item
+        android:id="@+id/navigation_savings"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_save"
+        android:title="@string/savings" />
+    <item
+        android:id="@+id/navigation_categories"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="@string/categories" />
+    <item
+        android:id="@+id/navigation_settings"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="@string/settings" />
+</menu>

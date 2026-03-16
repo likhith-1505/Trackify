@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Material Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Trackify Premium Color Palette -->
+    <!-- Primary Background - Deep Obsidian -->
+    <color name="deep_obsidian">#101820</color>
+    <color name="primary_background">#101820</color>
+    <color name="background">#101820</color>
+    
+    <!-- Surface - Dark Charcoal (for cards and elevated surfaces) -->
+    <color name="surface">#1F2933</color>
+    <color name="surface_variant">#2A3541</color>
+    <color name="card_background">#1F2933</color>
+    
+    <!-- Accent - Matte Gold (for branding, highlights, FAB) -->
+    <color name="matte_gold">#F2C94C</color>
+    <color name="accent_gold">#F2C94C</color>
+    <color name="accent_gold_dark">#D4AA3A</color>
+    
+    <!-- Income Signal - Neon Mint (clear positive) -->
+    <color name="neon_mint">#00E676</color>
+    <color name="income_green">#00E676</color>
+    <color name="income_green_light">#69F0AE</color>
+    
+    <!-- Expense Signal - Fluorescent Red (clear negative) -->
+    <color name="fluorescent_red">#FF5252</color>
+    <color name="expense_red">#FF5252</color>
+    <color name="expense_red_light">#FF8A80</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B3B8</color>
+    <color name="text_tertiary">#6B7280</color>
+    
+    <!-- Border & Divider -->
+    <color name="border_glass">#3E4C59</color>
+    <color name="divider">#2D3748</color>
+    
+    <!-- Overlay & Scrim -->
+    <color name="overlay_dark">#CC101820</color>
+    <color name="scrim">#80000000</color>
+    
+    <!-- Status Colors -->
+    <color name="status_pending">#FFA726</color>
+    <color name="status_recurring">#42A5F5</color>
+    <color name="status_warning">#FFCA28</color>
+    
+    <!-- Additional UI Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="success">#00E676</color>
+    <color name="warning">#FFA726</color>
+    <color name="error">#FF5252</color>
+</resources>
